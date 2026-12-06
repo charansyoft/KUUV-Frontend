@@ -17,7 +17,7 @@ const { theme } = useAppTheme();
       style={{
         flex: 1,
         paddingTop: height * 0.25,
-        backgroundColor: theme.BackGround, // inline background black
+        backgroundColor: theme.backgroundColor, // inline background black
         justifyContent: "space-between",
         padding: 20,
       }}
